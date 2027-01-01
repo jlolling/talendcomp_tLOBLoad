@@ -27,8 +27,8 @@ public class TestLOBDownloader {
 			while (rs.next()) {
 				d.setValue("ID", rs.getObject(1), null);
 				d.setValue("date", rs.getDate(4), "yyyy-MM-dd");
-				d.downloadLob(rs.getObject(2), "/var/testdata/lob/blob/blob_{ID}_{date}.bin", null);
-				d.downloadLob(rs.getObject(3), "/var/testdata/lob/clob/clob_{ID}.txt", "UTF-8");
+				d.downloadLob(rs.getObject(2), "/Users/jlolling/development/testdata/lob/blob/blob_{ID}_{date}.bin", null);
+				d.downloadLob(rs.getObject(3), "/Users/jlolling/development/testdata/lob/clob/clob_{ID}.txt", "UTF-8");
 			}
 		} catch (Exception e) {
 			// TODO Auto-generated catch block
